@@ -25,3 +25,6 @@ FROM DEMO.DEMO.I_NYCTRAFFIC;
 DESCRIBE  TABLE DEMO.DEMO.I_NYCTRAFFIC;
 
 ````
+
+
+https://docs.snowflake.com/en/user-guide/interactive#label-interactive-create-an-interactive-table
